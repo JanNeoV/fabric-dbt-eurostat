@@ -38,8 +38,9 @@ graph TD;
 
 ## Requirements
 
-1. **Python 3.7+**  
-   - Check with `python --version` or `python3 --version`.
+1. **Python compatible with the selected dbt-fabric release**
+   - Historical tutorial example: the exact tested Python/adapter combination is not documented here, and a current installation was not revalidated on 2026-12-04.
+   - The unpinned installation command below does not reproduce the original environment. Check the selected release's [Python requirements](https://pypi.org/project/dbt-fabric/) before installation; the former blanket Python 3.7+ claim is withdrawn.
 
 2. **Microsoft ODBC Driver for SQL Server**  
    - [Windows instructions](https://learn.microsoft.com/sql/connect/odbc/download-odbc-driver-for-sql-server).  
